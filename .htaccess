@@ -1,0 +1,8 @@
+RewriteEngine On
+
+
+#RewriteCond %{REQUEST_URI} !^/public/ [NC]
+#RewriteCond %{DOCUMENT_ROOT}/public%{REQUEST_URI} -f
+#RewriteRule "^(.*)$" public/$1 [END]
+
+RewriteRule ^api/(.*)$ index.php?route=$1 [L,QSA]
